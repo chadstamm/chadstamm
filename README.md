@@ -1,6 +1,6 @@
 # Chad Stamm
 
-I work at the intersection of AI, storytelling, and creative strategy. Executive Creative Director and AI Integrator at [TMC Digital Media](https://www.tmcdigitalmedia.com). Based in Lisbon.
+I am a #Possiblist working at the intersection of AI, storytelling, and creative strategy. Executive Creative Director and AI Integrator at [TMC Digital Media](https://www.tmcdigitalmedia.com). Based in Lisbon.
 
 ## Open source
 
